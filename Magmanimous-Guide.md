@@ -1,15 +1,15 @@
 ### Nether Merchants
-Nether Merchants are a new mob added by Magmanimous. Based of piglins, these merchants trade using Netherite Ingots instead.
+Nether Merchants are a new mob added by Magmanimous. Based off of piglins, these merchants barter using Netherite Ingots.
 
-To create a Nether Merchant, a player must feed a golden carrot to a baby piglin while it has a strength potion effect applied. Shortly afterwards, the baby piglin will grow up into a Nether Merchant. Be careful not to attack these merchants, as they have more health and armor than a normal piglin and do not offer any special drops.
+To create a Nether Merchant, a player must feed a golden carrot to a baby piglin while it has a strength effect applied. Shortly afterwards, the baby piglin will grow into a Nether Merchant. Be careful not to attack these merchants, as they have more health and armor than a normal piglin and do not offer any special drops.
 
-Among the drops offered by Nether Merchants is the Nether Catalyst, a magical item used to start the crafting process used in a **Nether Forge**.
+Among the drops offered by Nether Merchants is the Nether Catalyst, a magical item used to start the crafting process used in a [Nether Forge](#Nether-Forge).
 
-### Nether Pedestal
-The Nether Pedestal is a core component of the [Nether Forge](#Nether-Forge). When right-clicked with an item, the pedestal will take the item and display it.
+### Nether Forge Pedestal
+The Nether Forge Pedestal is a core component of the [Nether Forge](#Nether-Forge). When right-clicked with an item, the pedestal will take the item and display it.
 
 ### Magma Tank
-The Magma Tank is another core component of the [Nether Forge](#Nether-Forge) by serving as its fuel source. The Magma Tank will store magma blocks that it is right-clicked with. These blocks are used as fuel to create [Attuned Items](#Attuned-Items). The cost to attune an item is shown in the recipe for that Attuned Item in the Slimefun Guide.
+The Magma Tank is another core component of the [Nether Forge](#Nether-Forge) by serving as its fuel tank. The Magma Tank will store magma blocks that are right-clicked on it. These blocks are used as fuel to create [Attuned Items](#Attuned-Items). The cost to attune an item is shown in the recipe for that Attuned Item in the Slimefun Guide.
 
 ### Nether Forge
 The Nether Forge is a 3x3x3 multiblock machine which allows players to create [Attuned Items](#Attuned-Items).\
@@ -17,21 +17,21 @@ The structure is constructed in two parts:
 
 ##### Bottom Layer:
 ![image](https://user-images.githubusercontent.com/31554056/172486504-bda5f265-f139-4c46-bcda-2a38db09f8b6.png)\
-This layer has a Nether Forge Pedestal in the center, surrounded by inwards-facing Polished Blackstone Stairs.
+This layer has a [Nether Forge Pedestal](#Nether-Forge-Pedestal) in the center, surrounded by inwards-facing Polished Blackstone Stairs.
 
 ##### The middle layer is empty
 
 ##### Top Layer:
 ![image](https://user-images.githubusercontent.com/31554056/172486675-bf1e6452-d36a-477a-9699-895d4eae392e.png)\
-This layer has a Magma Tank in the center, surrounded by inwards-facing, upside-down Polished Blackstone Stairs.
+This layer has a [Magma Tank](#Magma-Tank) in the center, surrounded by inwards-facing, upside-down Polished Blackstone Stairs.
 
 Once fully constructed, the structure will look like this:\
 ![image](https://user-images.githubusercontent.com/31554056/172487426-04008cdc-5d98-4c25-b5b0-a66ddea5d0e0.png)
 
-If the structure is constructed incorrectly, the missing block and its location will be identified in the chat window.
+If the structure is constructed incorrectly, the missing block and its location will be identified in the chat window when a player attempts to craft using it.
 
 ### Nether Catalyst
-Nether Catalysts are used to start the a **Nether Forge**'s attunement process. If the **Nether Forge** is correctly constructed, interacting with the **Nether Forge Pedestal** with a Nether Catalyst attune the item hosted by the pedestal, if it can be attuned.
+Nether Catalysts are used to start the a [Nether Forge](#Nether-Forge)'s attunement process. If the [Nether Forge](#Nether-Forge) is correctly constructed, interacting with the [Nether Forge Pedestal](#Nether-Forge-Pedestal) with a [Nether Catalyst](#Nether-Catalyst) will attune the item hosted by the pedestal, if it is attunable.
 
 ### Attuned Items
-Attuned Items are end-game items of Magmanimous. Attunement only requires the base material of the item to match, and all item names, lore, enchantments, etc. will be preserved. When a player obtains a full set of attuned armor, any type of fire damage will give the player positive potion effects.
+Attuned Items are the end-game items of Magmanimous. Attunement only requires the base material of the item to match, while all item names, lore, enchantments, etc. are be preserved. When a player obtains a full set of attuned armor, any type of fire damage will give the player positive potion effects that buff the player.
